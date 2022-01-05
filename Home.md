@@ -1,6 +1,8 @@
 # XCL MATH TOOL 
-instagram = https://instagram/rf_osie
-Link Tree = https://linktr.ee/xcl404
+Social Media :
+* instagram = rf_osie
+* Link Tree = https://linktr.ee/xcl404 
+
 
 Before using the Code : 
 1. install python 3.10+
